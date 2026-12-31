@@ -81,10 +81,12 @@
         <span class="brand__short" aria-hidden="true">HK</span>
       </a>
       <nav class="nav" aria-label="Primary">
-        <a class="nav__link" href="#about">About</a>
+        <a class="nav__link nav__link--wide" href="#about">About</a>
         <a class="nav__link" href="#work">Work</a>
         <a class="nav__link" href="#writing">Writing</a>
-        <a class="nav__link" href="#contact">Contact</a>
+        <a class="nav__link nav__link--wide" href="#built">Built</a>
+        <a class="nav__link nav__link--wide" href="#contact">Contact</a>
+        <a class="nav__link" href="./Harshavardhan_Katkam_Resume.pdf" target="_blank" rel="noopener">R&eacute;sum&eacute;</a>
         <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle theme" aria-pressed="false">
           <svg class="icon icon--moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4 6.2 6.2 0 0 0 20 14.5Z"></path></svg>
           <svg class="icon icon--sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>
@@ -100,7 +102,8 @@
         <h1 class="hero__title" id="hero-title">Hey, I&rsquo;m Harshavardhan. I build the backend systems people <em>quietly rely on</em>.</h1>
         <p class="hero__intro">I&rsquo;m a senior backend engineer in Hyderabad with more than five years spent designing, shipping, and owning distributed systems end to end. The work I care about is the unglamorous kind &mdash; zero-downtime schema migrations, incidents chased to their real root cause, and pipelines that refuse to drop a message.</p>
         <p class="hero__actions">
-          <a class="cta" href="https://www.linkedin.com/in/harshavardhankatkam" rel="me noopener">Say hello on LinkedIn<span class="cta__arrow" aria-hidden="true">&rarr;</span></a>
+          <a class="cta" href="#writing">Read my writing<span class="cta__arrow" aria-hidden="true">&rarr;</span></a>
+          <a class="cta" href="#contact">Get in touch<span class="cta__arrow" aria-hidden="true">&rarr;</span></a>
         </p>
       </div>
     </section>
@@ -281,6 +284,11 @@
               <a class="post__title" href="https://harshakatkam.dev/tool-calling-hand-rolled" rel="noopener"><span class="post__num">Day 06</span> Tool calling, hand-rolled: what the API actually sends</a>
               <p class="post__note">Two tools, a sandbox and a bounded loop, and why a provider that accepts a broken transcript means your tests must enforce the protocol.</p>
             </li>
+            <li class="post">
+              <time class="post__date" datetime="2026-12-31">Dec 31, 2026</time>
+              <a class="post__title" href="https://harshakatkam.dev/week-one-payoff-first-map" rel="noopener"><span class="post__num">Day 07</span> I gave it a repo it had never seen. It found the front door</a>
+              <p class="post__note">The first onboarding map end to end, checked claim by claim against the source: what it got right, missed and invented.</p>
+            </li>
           </ol>
         </div>
         <div class="more" data-reveal>
@@ -307,16 +315,37 @@
       </div>
     </section>
 
+    <section id="built" aria-labelledby="built-title">
+      <div class="wrap">
+        <div class="section__head" data-reveal>
+          <h2 class="section__title" id="built-title">Things I&rsquo;ve built</h2>
+          <p class="section__lead">Personal projects, built in the open.</p>
+        </div>
+        <ol class="selected stagger">
+          <li class="pick" data-reveal>
+            <h3 class="pick__title"><a class="link" href="https://github.com/Harshavardhan17/cartographer" rel="noopener">cartographer</a></h3>
+            <p class="pick__note">An AI agent built from an empty file, one real capability a day: the agent loop, structured output, tool calling and the tests that hold it to the protocol. Every step is explained in the <a class="link" href="https://harshakatkam.dev/series/agent-series" rel="noopener">30-day series</a>.</p>
+          </li>
+          <li class="pick" data-reveal>
+            <h3 class="pick__title"><a class="link" href="https://github.com/Harshavardhan17/harshakatkam.dev" rel="noopener">This site</a></h3>
+            <p class="pick__note">Hand-written HTML, CSS and a little vanilla JavaScript: self-hosted fonts, light and dark themes, reduced-motion support, and no trackers or third-party scripts.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
     <section id="contact" aria-labelledby="contact-title">
       <div class="wrap">
         <div class="section__head" data-reveal>
           <h2 class="section__title" id="contact-title">Let&rsquo;s talk</h2>
         </div>
         <div class="contact" data-reveal>
-          <p class="contact__pitch">I&rsquo;m always happy to talk backend systems, reliability, or a hard problem you&rsquo;re stuck on. LinkedIn is the surest way to reach me.</p>
+          <p class="contact__pitch">I&rsquo;m always happy to talk backend systems, reliability, or a hard problem you&rsquo;re stuck on. Email is the quickest way to reach me; LinkedIn works too.</p>
           <p class="contact__links">
+            <a class="link" href="mailto:harshavardhan.katkam@gmail.com">harshavardhan.katkam@gmail.com</a>
             <a class="link" href="https://www.linkedin.com/in/harshavardhankatkam" rel="me noopener">Connect on LinkedIn</a>
             <a class="link" href="https://github.com/Harshavardhan17" rel="me noopener">Code on GitHub</a>
+            <a class="link" href="./Harshavardhan_Katkam_Resume.pdf" target="_blank" rel="noopener">R&eacute;sum&eacute; (PDF)</a>
           </p>
         </div>
       </div>
